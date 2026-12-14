@@ -9,21 +9,79 @@
   <meta property="og:title" content="Murat Sönmez — Resmi Yazar Web Sitesi ve 20 Eserlik Külliyat" />
   <meta property="og:description" content="Yazar Murat Sönmez'in resmi web sitesi. Hakikatin Dokuz İzi, Ben Uyandım, Yedinci Parsel, Kuyu, Kofi ve 20 eserlik külliyatı." />
   <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="Murat Sönmez — Resmi Yazar Web Sitesi" />
   <meta property="og:url" content="https://yazarmuratsonmez.github.io/" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c1917'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='bold' font-size='28' fill='%23f59e0b'%3EMS%3C/text%3E%3C/svg%3E" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Murat Sönmez",
-    "jobTitle": "Yazar",
-    "url": "https://yazarmuratsonmez.github.io/",
-    "email": "mailto:www.muratfatmaordumardin@gmail.com",
-    "sameAs": [
-      "https://www.instagram.com/yazarmuratsonmez/",
-      "https://1000kitap.com/yazarmuratsonmez",
-      "https://www.kitapyurdu.com/yazar/murat-sonmez/300294.html",
-      "https://muratsonmezyazarkitaplari.blogspot.com/"
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://yazarmuratsonmez.github.io/#yazar",
+        "name": "Murat Sönmez",
+        "jobTitle": "Yazar",
+        "birthDate": "1988-10-06",
+        "birthPlace": {
+          "@type": "Place",
+          "name": "İstanbul, Türkiye"
+        },
+        "nationality": "TR",
+        "knowsLanguage": "tr",
+        "description": "Çağdaş Türk edebiyatında felsefi kurgu, psikolojik derinlik ve varoluşsal temalar üzerine 20 eserlik külliyata sahip yazar (Hakikatin Dokuz İzi, Ben Uyandım, Yedinci Parsel, Kuyu, Kofi).",
+        "url": "https://yazarmuratsonmez.github.io/",
+        "email": "mailto:www.muratfatmaordumardin@gmail.com",
+        "sameAs": [
+          "https://www.instagram.com/yazarmuratsonmez/",
+          "https://1000kitap.com/yazarmuratsonmez",
+          "https://www.kitapyurdu.com/yazar/murat-sonmez/300294.html",
+          "https://muratsonmezyazarkitaplari.blogspot.com/",
+          "https://github.com/Yazarmuratsonmez/yazarmuratsonmez.github.io"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://yazarmuratsonmez.github.io/#site",
+        "url": "https://yazarmuratsonmez.github.io/",
+        "name": "Murat Sönmez — Resmi Yazar Web Sitesi ve 20 Eserlik Külliyat",
+        "inLanguage": "tr",
+        "publisher": { "@id": "https://yazarmuratsonmez.github.io/#yazar" }
+      },
+      {
+        "@type": "Book",
+        "name": "Ben Uyandım",
+        "author": { "@id": "https://yazarmuratsonmez.github.io/#yazar" },
+        "isbn": "9786258983906",
+        "numberOfPages": 136,
+        "datePublished": "2026",
+        "inLanguage": "tr",
+        "publisher": { "@type": "Organization", "name": "Amore Yayınevi" }
+      },
+      {
+        "@type": "Book",
+        "name": "Hakikatin Dokuz İzi",
+        "author": { "@id": "https://yazarmuratsonmez.github.io/#yazar" },
+        "inLanguage": "tr"
+      },
+      {
+        "@type": "Book",
+        "name": "Yedinci Parsel (İsimsiz Mezar)",
+        "author": { "@id": "https://yazarmuratsonmez.github.io/#yazar" },
+        "inLanguage": "tr"
+      },
+      {
+        "@type": "Book",
+        "name": "Kofi — Bir Yol, Bir Yürek, Bir Dönüş",
+        "author": { "@id": "https://yazarmuratsonmez.github.io/#yazar" },
+        "inLanguage": "tr"
+      },
+      {
+        "@type": "Book",
+        "name": "Kuyu",
+        "author": { "@id": "https://yazarmuratsonmez.github.io/#yazar" },
+        "inLanguage": "tr"
+      }
     ]
   }
   </script>
@@ -94,9 +152,10 @@
 
   <!-- Navbar -->
   <header class="sticky top-0 z-40 border-b border-stone-200/80 dark:border-stone-800 bg-paper/90 dark:bg-night/90 backdrop-blur-md">
+    <div id="scrollProgress" class="h-0.5 bg-amberleaf dark:bg-amber-400 transition-[width] duration-150" style="width: 0%"></div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-16">
-        <a href="#ana-sayfa" class="flex items-center gap-2.5 group">
+        <a href="#ana-sayfa" class="flex items-center gap-2.5 group shrink-0">
           <span class="w-9 h-9 rounded-lg bg-stone-900 dark:bg-amber-600 text-paper flex items-center justify-center font-editorial font-bold text-lg tracking-wider shadow-sm">MS</span>
           <div class="leading-tight">
             <span class="block font-editorial text-xl font-bold tracking-wide text-stone-900 dark:text-white">MURAT SÖNMEZ</span>
@@ -104,33 +163,30 @@
           </div>
         </a>
 
-        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-stone-700 dark:text-stone-300">
-          <a href="#ana-sayfa" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors">Ana Sayfa</a>
-          <a href="#yayindakiler" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors">Yayındakiler</a>
-          <a href="#kitaplar" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors">Külliyat (20)</a>
-          <a href="#hakikat-serisi" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors">Hakikat Serisi</a>
-          <a href="#hakkimda" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors">Hakkımda</a>
-          <a href="#alintilar" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors">Alıntılar</a>
-          <a href="#edebiyat-duraklari" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors">Edebiyat</a>
-          <a href="#yazilar" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors">Yazılar</a>
-          <a href="#ilham-dunyam" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors">İlham Dünyam</a>
-          <a href="#iletisim" class="px-4 py-2 rounded-full bg-stone-900 dark:bg-amber-600 text-white hover:bg-amberleaf dark:hover:bg-amber-500 transition-colors">İletişim</a>
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-stone-700 dark:text-stone-300">
+          <a href="#ana-sayfa" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors whitespace-nowrap">Ana Sayfa</a>
+          <a href="#yayindakiler" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors whitespace-nowrap">Yayındakiler</a>
+          <a href="#kitaplar" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors whitespace-nowrap">Külliyat (20)</a>
+          <a href="#hakikat-serisi" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors whitespace-nowrap">Hakikat Serisi</a>
+          <a href="#hakkimda" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors whitespace-nowrap">Hakkımda</a>
+          <a href="#yazilar" class="hover:text-amberleaf dark:hover:text-amber-400 transition-colors whitespace-nowrap">Yazılar</a>
+          <a href="#iletisim" class="px-4 py-2 rounded-full bg-stone-900 dark:bg-amber-600 text-white hover:bg-amberleaf dark:hover:bg-amber-500 transition-colors whitespace-nowrap">İletişim</a>
         </nav>
 
-        <div class="flex items-center gap-2">
+        <div class="flex items-center gap-2 shrink-0">
           <button id="themeToggle" type="button" aria-label="Okuma temasını değiştir" class="p-2 rounded-lg border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
             <i data-lucide="moon" class="w-4 h-4 block dark:hidden"></i>
             <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
           </button>
-          <button id="mobileMenuBtn" type="button" aria-label="Menüyü aç" class="md:hidden p-2 rounded-lg border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
+          <button id="mobileMenuBtn" type="button" aria-label="Menüyü aç" class="lg:hidden p-2 rounded-lg border border-stone-200 dark:border-stone-700 hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors">
             <i data-lucide="menu" class="w-5 h-5"></i>
           </button>
         </div>
       </div>
     </div>
 
-    <!-- Mobile Menu -->
-    <div id="mobileMenu" class="hidden md:hidden border-t border-stone-200 dark:border-stone-800 bg-paper dark:bg-night px-4 py-4 space-y-2 text-sm font-medium">
+    <!-- Mobile & Tablet Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-stone-200 dark:border-stone-800 bg-paper dark:bg-night px-4 py-4 space-y-2 text-sm font-medium max-h-[80vh] overflow-y-auto">
       <a href="#ana-sayfa" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-parchment dark:hover:bg-stone-800">Ana Sayfa</a>
       <a href="#yayindakiler" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-parchment dark:hover:bg-stone-800">Yayındaki Eserler</a>
       <a href="#kitaplar" class="mobile-nav-link block px-3 py-2 rounded-lg hover:bg-parchment dark:hover:bg-stone-800">20 Kitaplık Külliyat</a>
@@ -605,6 +661,18 @@
     </div>
   </section>
 
+  <!-- Video Tanıtım / Söyleşi Vitrini (SITE_AYARLARI.videoVitrin ile yönetilir) -->
+  <section id="video-vitrin" class="hidden py-16 lg:py-20 border-t border-stone-200 dark:border-stone-800 bg-parchment/40 dark:bg-stone-900/20">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-amberleaf dark:text-amber-400">Görsel &amp; Sesli Vitrin</span>
+        <h2 id="videoVitrinTitle" class="font-editorial text-3xl sm:text-4xl font-bold text-stone-900 dark:text-white mt-2"></h2>
+        <p id="videoVitrinDesc" class="text-sm text-stone-600 dark:text-stone-400 mt-2"></p>
+      </div>
+      <div id="videoVitrinPlayer" class="rounded-2xl overflow-hidden shadow-xl border border-stone-200 dark:border-stone-800 bg-stone-950 aspect-video"></div>
+    </div>
+  </section>
+
   <section id="iletisim" class="py-16 lg:py-24 bg-parchment/60 dark:bg-stone-900/40">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-10">
@@ -624,6 +692,16 @@
                 <span id="contactEmailText" class="block text-sm font-semibold text-stone-900 dark:text-white truncate">www.muratfatmaordumardin@gmail.com</span>
               </div>
               <button id="copyEmailBtn" type="button" class="shrink-0 px-3 py-1.5 rounded-lg bg-stone-100 dark:bg-stone-800 hover:bg-amber-100 dark:hover:bg-amber-900/40 text-xs font-semibold text-stone-800 dark:text-stone-200 transition-colors">
+                Kopyala
+              </button>
+            </div>
+
+            <div class="p-4 rounded-xl bg-white dark:bg-nightcard border border-stone-200 dark:border-stone-800 flex items-center justify-between gap-3">
+              <div class="min-w-0">
+                <span class="block text-xs text-stone-500 dark:text-stone-400">E-posta Adresi (www olmadan)</span>
+                <span id="contactEmailText2" class="block text-sm font-semibold text-stone-900 dark:text-white truncate">muratfatmaordumardin@gmail.com</span>
+              </div>
+              <button id="copyEmailBtn2" type="button" class="shrink-0 px-3 py-1.5 rounded-lg bg-stone-100 dark:bg-stone-800 hover:bg-amber-100 dark:hover:bg-amber-900/40 text-xs font-semibold text-stone-800 dark:text-stone-200 transition-colors">
                 Kopyala
               </button>
             </div>
@@ -739,6 +817,7 @@
     // =========================================================
     const SITE_AYARLARI = {
       eposta: "www.muratfatmaordumardin@gmail.com",
+      eposta2: "muratfatmaordumardin@gmail.com",
       telefonGoster: false, // Telefonu göstermek istersen true yap
       telefon: "",          // Örn: "05xx xxx xx xx"
       instagram: "https://www.instagram.com/yazarmuratsonmez/",
@@ -755,6 +834,13 @@
         alintilar: true,         // Alıntılar bölümünü gizlemek için false yap
         edebiyatTemalari: true,  // Edebiyat Durakları bölümünü gizlemek için false yap
         yazilar: true            // Yazılar & Duyurular bölümünü gizlemek için false yap
+      },
+      videoVitrin: {
+        aktif: false,            // Video eklemek istediğinde true yap ve aşağıya YouTube linkini yaz
+        baslik: "Yazarın Kaleminden Video Tanıtım",
+        aciklama: "Eserlerin ortaya çıkış öyküsü, okur söyleşileri ve kısa tanıtım videoları.",
+        youtubeUrl: "",          // Örn: "https://www.youtube.com/watch?v=VIDEO_KODU"
+        mp4Url: ""               // Veya doğrudan .mp4 video bağlantısı
       }
     };
 
@@ -1334,7 +1420,7 @@
           : "bg-stone-100 text-stone-700 dark:bg-stone-800 dark:text-stone-300";
 
         return `
-          <article class="group bg-white dark:bg-nightcard rounded-2xl p-4 border border-stone-200/90 dark:border-stone-800 shadow-sm hover:shadow-xl transition-all flex flex-col">
+          <article class="group bg-white dark:bg-nightcard rounded-2xl p-4 border border-stone-200/90 dark:border-stone-800 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
             <div class="cursor-pointer open-book-modal" data-book-id="${book.id}">
               ${renderCover(book)}
             </div>
@@ -1476,194 +1562,6 @@ ${shareUrl}`, "Kitabın paylaşım linki kopyalandı!");
       });
       btn.className = "cat-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-stone-900 dark:bg-amber-600 text-white transition-colors";
       renderBooks();
-
-    // Dönen Hakikat Dörtlemesi Biyografi Sahnesi (9 -> 7 -> 3 -> Tek)
-    (function initHakikatStage() {
-      if (!Array.isArray(HAKIKAT_BIYOGRAFI) || HAKIKAT_BIYOGRAFI.length === 0) return;
-      let idx = 0;
-      let autoPlaying = true;
-      const orbNum = document.getElementById("hakikatOrbNumber");
-      const orbSub = document.getElementById("hakikatOrbSubtitle");
-      const stTag = document.getElementById("hakikatStageTag");
-      const stTitle = document.getElementById("hakikatStageTitle");
-      const stHook = document.getElementById("hakikatStageHook");
-      const stBio = document.getElementById("hakikatStageBio");
-      const stQ = document.getElementById("hakikatStageQuestion");
-      const stBtn = document.getElementById("hakikatStageOpenBtn");
-      const autoBtn = document.getElementById("hakikatAutoBtn");
-      const nodes = document.querySelectorAll(".hakikat-node");
-
-      function renderStage(i) {
-        const item = HAKIKAT_BIYOGRAFI[i];
-        if (!item || !orbNum) return;
-        orbNum.textContent = item.sayi;
-        orbSub.textContent = item.alt;
-        stTag.textContent = item.etiket;
-        stTitle.textContent = item.baslik;
-        stHook.textContent = item.kanca;
-        stBio.textContent = item.biyografi;
-        stQ.textContent = item.soru;
-        stBtn.dataset.bookId = String(item.bookId);
-        nodes.forEach((n, nIdx) => {
-          const active = nIdx === i;
-          n.className = `hakikat-node absolute ${
-            nIdx === 0 ? "-top-3 left-1/2 -translate-x-1/2" :
-            nIdx === 1 ? "top-1/2 -right-3 -translate-y-1/2" :
-            nIdx === 2 ? "-bottom-3 left-1/2 -translate-x-1/2" :
-            "top-1/2 -left-3 -translate-y-1/2"
-          } w-11 h-11 rounded-full font-editorial font-bold text-lg shadow-lg border-2 transition-transform hover:scale-110 ${
-            active ? "bg-amber-600 text-white border-stone-900 scale-110" : "bg-stone-800 text-stone-200 border-stone-700"
-          }`;
-        });
-      }
-
-      nodes.forEach(n => {
-        n.addEventListener("click", () => {
-          idx = Number(n.dataset.hidx);
-          renderStage(idx);
-        });
-      });
-      document.getElementById("hakikatNextBtn")?.addEventListener("click", () => {
-        idx = (idx + 1) % HAKIKAT_BIYOGRAFI.length;
-        renderStage(idx);
-      });
-      autoBtn?.addEventListener("click", () => {
-        autoPlaying = !autoPlaying;
-        autoBtn.textContent = autoPlaying ? "Duraklat" : "Otomatik Döndür";
-      });
-      setInterval(() => {
-        if (autoPlaying) {
-          idx = (idx + 1) % HAKIKAT_BIYOGRAFI.length;
-          renderStage(idx);
-        }
-      }, 5000);
-      renderStage(0);
-    })();
-
-    // 3 Soruluk Hangi Kitapla Başlamalıyım Rehberi
-    (function initReaderQuiz() {
-      const toggleBtn = document.getElementById("toggleQuizBtn");
-      const quizBody = document.getElementById("quizBody");
-      const stepEl = document.getElementById("quizStepContainer");
-      const resEl = document.getElementById("quizResultContainer");
-      if (!toggleBtn || !quizBody) return;
-
-      const steps = [
-        {
-          q: "1/3 · Bugün bir kitapta en çok ne arıyorsun?",
-          opts: [
-            { label: "Derin felsefi sorgulama ve hakikat arayışı", key: "phil" },
-            { label: "İçsel uyanış ve yeniden başlama cesareti", key: "wake" },
-            { label: "İnsan ilişkileri, vicdan ve sürükleyici hikâye", key: "drama" }
-          ]
-        },
-        {
-          q: "2/3 · Nasıl bir okuma temposu istersin?",
-          opts: [
-            { label: "Bir oturuşta biten akıcı ve yoğun anlatı", key: "short" },
-            { label: "Sindire sindire okunan uzun ve katmanlı roman", key: "long" }
-          ]
-        },
-        {
-          q: "3/3 · Kitabı kapattığında sende ne kalsın?",
-          opts: [
-            { label: "Kendime soracağım güçlü bir vicdan sorusu", key: "question" },
-            { label: "Umut, şifa ve hayata yeni bir bakış", key: "hope" }
-          ]
-        }
-      ];
-
-      let answers = [];
-      let stepIdx = 0;
-
-      function renderStep() {
-        resEl.classList.add("hidden");
-        stepEl.classList.remove("hidden");
-        const s = steps[stepIdx];
-        stepEl.innerHTML = `
-          <p class="text-sm font-semibold text-stone-800 dark:text-stone-200 mb-3">${s.q}</p>
-          <div class="grid sm:grid-cols-3 gap-2.5">
-            ${s.opts.map(o => `<button type="button" data-qkey="${o.key}" class="quiz-opt-btn p-3 rounded-xl text-left text-xs font-medium bg-white dark:bg-nightcard border border-stone-200 dark:border-stone-700 hover:border-amber-500 transition-colors">${o.label}</button>`).join("")}
-          </div>
-        `;
-        stepEl.querySelectorAll(".quiz-opt-btn").forEach(btn => {
-          btn.addEventListener("click", () => {
-            answers.push(btn.dataset.qkey);
-            if (stepIdx < steps.length - 1) {
-              stepIdx++;
-              renderStep();
-            } else {
-              showQuizResult();
-            }
-          });
-        });
-      }
-
-      function showQuizResult() {
-        stepEl.classList.add("hidden");
-        resEl.classList.remove("hidden");
-        const pickIds = answers[0] === "phil" ? [1, 16] : answers[0] === "wake" ? [2, 19] : [3, 4];
-        const recs = pickIds.map(id => BOOKS.find(b => b.id === id)).filter(Boolean);
-        resEl.innerHTML = `
-          <div class="flex items-center justify-between gap-2 mb-3">
-            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">Sana Özel Önerilen Eserler</span>
-            <button id="restartQuizBtn" type="button" class="text-xs font-semibold text-amberleaf dark:text-amber-400 hover:underline">Testi Yenile</button>
-          </div>
-          <div class="grid sm:grid-cols-2 gap-3">
-            ${recs.map(b => `
-              <div class="p-4 rounded-xl bg-white dark:bg-nightcard border border-stone-200 dark:border-stone-700 flex items-center justify-between gap-3">
-                <div>
-                  <h4 class="font-editorial text-lg font-bold text-stone-900 dark:text-white">${b.title}</h4>
-                  <p class="text-[11px] text-stone-500 dark:text-stone-400">${b.genre}</p>
-                </div>
-                <button type="button" data-book-id="${b.id}" class="open-book-modal shrink-0 px-3 py-1.5 rounded-lg bg-amber-600 text-white text-xs font-semibold hover:bg-amber-500">Aç →</button>
-              </div>
-            `).join("")}
-          </div>
-        `;
-        document.getElementById("restartQuizBtn")?.addEventListener("click", () => {
-          answers = [];
-          stepIdx = 0;
-          renderStep();
-        });
-      }
-
-      toggleBtn.addEventListener("click", () => {
-        const opening = quizBody.classList.contains("hidden");
-        quizBody.classList.toggle("hidden");
-        toggleBtn.textContent = opening ? "Rehberi Gizle" : "3 Soruda Kitabını Bul";
-        if (opening) {
-          answers = [];
-          stepIdx = 0;
-          renderStep();
-        }
-      });
-    })();
-
-    // Basın & Yayınevi Biyografi Kopyalama
-    document.getElementById("copyShortBioBtn")?.addEventListener("click", () => {
-      copyText(
-        "Murat Sönmez (d. 1988, İstanbul), çağdaş Türk edebiyatında felsefi kurgu, psikolojik derinlik ve varoluşsal temalar üzerine eserler kaleme alan yazardır. Hakikatin Dokuz İzi ve Ben Uyandım başta olmak üzere yirmi eserlik bir külliyata sahiptir.",
-        "Kısa yazar biyografisi kopyalandı!"
-      );
-    });
-    document.getElementById("copyLongBioBtn")?.addEventListener("click", () => {
-      copyText(
-        `Murat Sönmez (6 Ekim 1988, İstanbul), çağdaş Türk edebiyatında insanın içsel uyanışını, vicdan muhasebesini ve hakikat arayışını merkezine alan eserler üretmektedir. Hakikat Dörtlemesi (Hakikatin Dokuz İzi, Hakikatin Yedi İzi, Hakikatin 3 İzi, Hakikatin Tek İzi) ile Ben Uyandım, Yedinci Parsel, Kuyu ve Kofi gibi yirmi eserlik külliyatında Doğu hikmetiyle modern psikolojik tahlili buluşturur.\n\nResmi Site: https://yazarmuratsonmez.github.io/\nİletişim: ${SITE_AYARLARI.eposta}`,
-        "Uzun biyografi ve iletişim özeti kopyalandı!"
-      );
-    });
-
-    // Paylaşım Linkinden (#kitap=ID) Otomatik Kitap Açma
-    (function checkBookHash() {
-      const m = window.location.hash.match(/^#kitap=(\d+)$/);
-      if (m) {
-        const targetId = Number(m[1]);
-        setTimeout(() => openBookModal(targetId), 150);
-      }
-    })();
-
-    renderInspirations();
     });
 
     searchInput.addEventListener("input", (e) => {
@@ -1747,6 +1645,8 @@ ${shareUrl}`, "Kitabın paylaşım linki kopyalandı!");
       // İletişim Bilgileri
       const emailEl = document.getElementById("contactEmailText");
       if (emailEl) emailEl.textContent = SITE_AYARLARI.eposta;
+      const emailEl2 = document.getElementById("contactEmailText2");
+      if (emailEl2 && SITE_AYARLARI.eposta2) emailEl2.textContent = SITE_AYARLARI.eposta2;
 
       const phoneCard = document.getElementById("contactPhoneCard");
       const phoneText = document.getElementById("contactPhoneText");
@@ -1886,6 +1786,9 @@ ${shareUrl}`, "Kitabın paylaşım linki kopyalandı!");
     // Contact Actions
     document.getElementById("copyEmailBtn").addEventListener("click", () => {
       copyText(SITE_AYARLARI.eposta, "E-posta adresi kopyalandı!");
+    });
+    document.getElementById("copyEmailBtn2")?.addEventListener("click", () => {
+      copyText(SITE_AYARLARI.eposta2, "İkinci e-posta adresi kopyalandı!");
     });
 
     document.getElementById("copyMessageBtn").addEventListener("click", () => {
@@ -2166,6 +2069,230 @@ ${shareUrl}`, "Kitabın paylaşım linki kopyalandı!");
 
     // Init
     renderBooks();
+
+    // Dönen Hakikat Dörtlemesi Biyografi Sahnesi (9 -> 7 -> 3 -> Tek)
+    (function initHakikatStage() {
+      if (!Array.isArray(HAKIKAT_BIYOGRAFI) || HAKIKAT_BIYOGRAFI.length === 0) return;
+      let idx = 0;
+      let autoPlaying = true;
+      const orbNum = document.getElementById("hakikatOrbNumber");
+      const orbSub = document.getElementById("hakikatOrbSubtitle");
+      const stTag = document.getElementById("hakikatStageTag");
+      const stTitle = document.getElementById("hakikatStageTitle");
+      const stHook = document.getElementById("hakikatStageHook");
+      const stBio = document.getElementById("hakikatStageBio");
+      const stQ = document.getElementById("hakikatStageQuestion");
+      const stBtn = document.getElementById("hakikatStageOpenBtn");
+      const autoBtn = document.getElementById("hakikatAutoBtn");
+      const nodes = document.querySelectorAll(".hakikat-node");
+
+      function renderStage(i) {
+        const item = HAKIKAT_BIYOGRAFI[i];
+        if (!item || !orbNum) return;
+        orbNum.textContent = item.sayi;
+        orbSub.textContent = item.alt;
+        stTag.textContent = item.etiket;
+        stTitle.textContent = item.baslik;
+        stHook.textContent = item.kanca;
+        stBio.textContent = item.biyografi;
+        stQ.textContent = item.soru;
+        stBtn.dataset.bookId = String(item.bookId);
+        nodes.forEach((n, nIdx) => {
+          const active = nIdx === i;
+          n.className = `hakikat-node absolute ${
+            nIdx === 0 ? "-top-3 left-1/2 -translate-x-1/2" :
+            nIdx === 1 ? "top-1/2 -right-3 -translate-y-1/2" :
+            nIdx === 2 ? "-bottom-3 left-1/2 -translate-x-1/2" :
+            "top-1/2 -left-3 -translate-y-1/2"
+          } w-11 h-11 rounded-full font-editorial font-bold text-lg shadow-lg border-2 transition-transform hover:scale-110 ${
+            active ? "bg-amber-600 text-white border-stone-900 scale-110" : "bg-stone-800 text-stone-200 border-stone-700"
+          }`;
+        });
+      }
+
+      nodes.forEach(n => {
+        n.addEventListener("click", () => {
+          idx = Number(n.dataset.hidx);
+          renderStage(idx);
+        });
+      });
+      document.getElementById("hakikatNextBtn")?.addEventListener("click", () => {
+        idx = (idx + 1) % HAKIKAT_BIYOGRAFI.length;
+        renderStage(idx);
+      });
+      autoBtn?.addEventListener("click", () => {
+        autoPlaying = !autoPlaying;
+        autoBtn.textContent = autoPlaying ? "Duraklat" : "Otomatik Döndür";
+      });
+      setInterval(() => {
+        if (autoPlaying) {
+          idx = (idx + 1) % HAKIKAT_BIYOGRAFI.length;
+          renderStage(idx);
+        }
+      }, 5000);
+      renderStage(0);
+    })();
+
+    // 3 Soruluk Hangi Kitapla Başlamalıyım Rehberi
+    (function initReaderQuiz() {
+      const toggleBtn = document.getElementById("toggleQuizBtn");
+      const quizBody = document.getElementById("quizBody");
+      const stepEl = document.getElementById("quizStepContainer");
+      const resEl = document.getElementById("quizResultContainer");
+      if (!toggleBtn || !quizBody) return;
+
+      const steps = [
+        {
+          q: "1/3 · Bugün bir kitapta en çok ne arıyorsun?",
+          opts: [
+            { label: "Derin felsefi sorgulama ve hakikat arayışı", key: "phil" },
+            { label: "İçsel uyanış ve yeniden başlama cesareti", key: "wake" },
+            { label: "İnsan ilişkileri, vicdan ve sürükleyici hikâye", key: "drama" }
+          ]
+        },
+        {
+          q: "2/3 · Nasıl bir okuma temposu istersin?",
+          opts: [
+            { label: "Bir oturuşta biten akıcı ve yoğun anlatı", key: "short" },
+            { label: "Sindire sindire okunan uzun ve katmanlı roman", key: "long" }
+          ]
+        },
+        {
+          q: "3/3 · Kitabı kapattığında sende ne kalsın?",
+          opts: [
+            { label: "Kendime soracağım güçlü bir vicdan sorusu", key: "question" },
+            { label: "Umut, şifa ve hayata yeni bir bakış", key: "hope" }
+          ]
+        }
+      ];
+
+      let answers = [];
+      let stepIdx = 0;
+
+      function renderStep() {
+        resEl.classList.add("hidden");
+        stepEl.classList.remove("hidden");
+        const s = steps[stepIdx];
+        stepEl.innerHTML = `
+          <p class="text-sm font-semibold text-stone-800 dark:text-stone-200 mb-3">${s.q}</p>
+          <div class="grid sm:grid-cols-3 gap-2.5">
+            ${s.opts.map(o => `<button type="button" data-qkey="${o.key}" class="quiz-opt-btn p-3 rounded-xl text-left text-xs font-medium bg-white dark:bg-nightcard border border-stone-200 dark:border-stone-700 hover:border-amber-500 transition-colors">${o.label}</button>`).join("")}
+          </div>
+        `;
+        stepEl.querySelectorAll(".quiz-opt-btn").forEach(btn => {
+          btn.addEventListener("click", () => {
+            answers.push(btn.dataset.qkey);
+            if (stepIdx < steps.length - 1) {
+              stepIdx++;
+              renderStep();
+            } else {
+              showQuizResult();
+            }
+          });
+        });
+      }
+
+      function showQuizResult() {
+        stepEl.classList.add("hidden");
+        resEl.classList.remove("hidden");
+        const pickIds = answers[0] === "phil" ? [1, 16] : answers[0] === "wake" ? [2, 19] : [3, 4];
+        const recs = pickIds.map(id => BOOKS.find(b => b.id === id)).filter(Boolean);
+        resEl.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 dark:text-emerald-400">Sana Özel Önerilen Eserler</span>
+            <button id="restartQuizBtn" type="button" class="text-xs font-semibold text-amberleaf dark:text-amber-400 hover:underline">Testi Yenile</button>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-3">
+            ${recs.map(b => `
+              <div class="p-4 rounded-xl bg-white dark:bg-nightcard border border-stone-200 dark:border-stone-700 flex items-center justify-between gap-3">
+                <div>
+                  <h4 class="font-editorial text-lg font-bold text-stone-900 dark:text-white">${b.title}</h4>
+                  <p class="text-[11px] text-stone-500 dark:text-stone-400">${b.genre}</p>
+                </div>
+                <button type="button" data-book-id="${b.id}" class="open-book-modal shrink-0 px-3 py-1.5 rounded-lg bg-amber-600 text-white text-xs font-semibold hover:bg-amber-500">Aç →</button>
+              </div>
+            `).join("")}
+          </div>
+        `;
+        document.getElementById("restartQuizBtn")?.addEventListener("click", () => {
+          answers = [];
+          stepIdx = 0;
+          renderStep();
+        });
+      }
+
+      toggleBtn.addEventListener("click", () => {
+        const opening = quizBody.classList.contains("hidden");
+        quizBody.classList.toggle("hidden");
+        toggleBtn.textContent = opening ? "Rehberi Gizle" : "3 Soruda Kitabını Bul";
+        if (opening) {
+          answers = [];
+          stepIdx = 0;
+          renderStep();
+        }
+      });
+    })();
+
+    // Basın & Yayınevi Biyografi Kopyalama
+    document.getElementById("copyShortBioBtn")?.addEventListener("click", () => {
+      copyText(
+        "Murat Sönmez (d. 1988, İstanbul), çağdaş Türk edebiyatında felsefi kurgu, psikolojik derinlik ve varoluşsal temalar üzerine eserler kaleme alan yazardır. Hakikatin Dokuz İzi ve Ben Uyandım başta olmak üzere yirmi eserlik bir külliyata sahiptir.",
+        "Kısa yazar biyografisi kopyalandı!"
+      );
+    });
+    document.getElementById("copyLongBioBtn")?.addEventListener("click", () => {
+      copyText(
+        `Murat Sönmez (6 Ekim 1988, İstanbul), çağdaş Türk edebiyatında insanın içsel uyanışını, vicdan muhasebesini ve hakikat arayışını merkezine alan eserler üretmektedir. Hakikat Dörtlemesi (Hakikatin Dokuz İzi, Hakikatin Yedi İzi, Hakikatin 3 İzi, Hakikatin Tek İzi) ile Ben Uyandım, Yedinci Parsel, Kuyu ve Kofi gibi yirmi eserlik külliyatında Doğu hikmetiyle modern psikolojik tahlili buluşturur.\n\nResmi Site: https://yazarmuratsonmez.github.io/\nİletişim: ${SITE_AYARLARI.eposta}`,
+        "Uzun biyografi ve iletişim özeti kopyalandı!"
+      );
+    });
+
+    // Paylaşım Linkinden (#kitap=ID) Otomatik Kitap Açma
+    (function checkBookHash() {
+      const m = window.location.hash.match(/^#kitap=(\d+)$/);
+      if (m) {
+        const targetId = Number(m[1]);
+        setTimeout(() => openBookModal(targetId), 150);
+      }
+    })();
+
+    // Video Vitrin (SITE_AYARLARI.videoVitrin.aktif = true olduğunda açılır)
+    (function initVideoVitrin() {
+      const cfg = SITE_AYARLARI.videoVitrin;
+      const sec = document.getElementById("video-vitrin");
+      if (!cfg || !cfg.aktif || !sec) return;
+      const yt = (cfg.youtubeUrl || "").trim();
+      const mp4 = (cfg.mp4Url || "").trim();
+      if (!yt && !mp4) return;
+      const titleEl = document.getElementById("videoVitrinTitle");
+      const descEl = document.getElementById("videoVitrinDesc");
+      const playerEl = document.getElementById("videoVitrinPlayer");
+      if (titleEl) titleEl.textContent = cfg.baslik || "Video Tanıtım";
+      if (descEl) descEl.textContent = cfg.aciklama || "";
+      if (yt) {
+        const m = yt.match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{6,})/);
+        const embedUrl = m ? `https://www.youtube-nocookie.com/embed/${m[1]}` : yt;
+        playerEl.innerHTML = `<iframe src="${embedUrl}" title="${cfg.baslik || "Video"}" class="w-full h-full border-0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+      } else if (mp4) {
+        playerEl.innerHTML = `<video src="${mp4}" controls playsinline class="w-full h-full object-cover"></video>`;
+      }
+      sec.classList.remove("hidden");
+    })();
+
+    // Okuma İlerleme Çubuğu
+    (function initScrollProgress() {
+      const bar = document.getElementById("scrollProgress");
+      if (!bar) return;
+      const updateBar = () => {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
+        bar.style.width = pct.toFixed(1) + "%";
+      };
+      window.addEventListener("scroll", updateBar, { passive: true });
+      updateBar();
+    })();
+
     if (window.lucide) {
       lucide.createIcons();
     }
